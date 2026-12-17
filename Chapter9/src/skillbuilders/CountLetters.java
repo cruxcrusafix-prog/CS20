@@ -14,15 +14,31 @@ String phrase;
 char[] phraseLetters;
 int offset;
 
-// Read full phrase from user
+
 System.out.print("Enter a phrase: ");
 phrase = input.nextLine();
 
 phrase = phrase.toUpperCase();
 
 phraseLetters = phrase.toCharArray();
+
+/* counts only valid letters in the phrase */
+for (int letter = 0; letter < phraseLetters.length; letter++) {
+    if (phraseLetters[letter] >= LOW && phraseLetters[letter] <= HIGH) {
+        offset = phraseLetters[letter] - LOW;
+        letterCounts[offset] += 1;
+    }
+}
+
+
+for (int i = LOW; i <= HIGH; i++) {
+    System.out.println((char) i + ": " + letterCounts[i - LOW]);
+}
+
+input.close();
 }
 }
+
 	
 	
 	
