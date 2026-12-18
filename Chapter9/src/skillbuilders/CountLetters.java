@@ -34,7 +34,7 @@ for (int letter = 0; letter < phraseLetters.length; letter++) {
 for (int i = LOW; i <= HIGH; i++) {
     System.out.println((char) i + ": " + letterCounts[i - LOW]);
 }
-//closes the program
+
 input.close();
 }
 }
